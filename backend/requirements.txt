@@ -1,0 +1,4 @@
+#hold 3rd module requirments
+
+fastapi==0.100.0
+unicorn==0.22.0

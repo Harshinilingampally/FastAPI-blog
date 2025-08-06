@@ -1,0 +1,5 @@
+_pycache
+*._pyc
+.env
+env
+test_db.db 
